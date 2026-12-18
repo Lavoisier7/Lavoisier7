@@ -4,4 +4,3 @@ I go by **Lavoisier** online. I’m a master’s student in computer science at 
 
 I also enjoy reading and writing about Jin Yong’s novels.
 
-[Personal website](https://lavoisier7.github.io/)
